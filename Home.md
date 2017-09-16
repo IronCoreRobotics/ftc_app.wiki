@@ -14,14 +14,23 @@
   * Running git on Mac OS
     * You can use git either through Android Studio or with the Mac terminal
       * [Instructions on how to use git through Android Studio](http://wii.logdown.com/posts/2013/11/15/android-studio-git-tutorial)
+* One-time setup
+  * You will need to do a one-time set up for git
+  * From a Mac Terminal or Windows Git Bash type: 
+  ``` 
+  $ git config --global user.name "Your Name"
+  $ git config --global user.email johndoe@example.com
+  ```
+  * Make a directory to put house your code. I typically create folders under my home/user directory. My typical folder structure is: 
+
+  ```  
+    home/user directory
+       dev
+         git
+           My Git Projects
+  ```  
+
 * Cloning FTC app code
   * Open a command prompt (terminal in Mac, Git Bash in Windows
-  * Make a directory to put house your code. I typically create folders under my home/user directory. My typical folder structure is:
 
- ```  
-  home/user directory
-     dev
-       git
-         My Git Projects
-```  
-* So from 
+  + So from the command prompt
