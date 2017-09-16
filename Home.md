@@ -5,7 +5,7 @@
     * [Windows Git Download](https://git-scm.com/download/win)
     * Run install, clicking next 
   * Running git on Windows
-    * You can use git either through Android Studio or with the Git Bash terminal
+    * You can use git either through Android Studio or with the Git Bash terminal.
       * [Instructions on how to use git through Android Studio](http://wii.logdown.com/posts/2013/11/15/android-studio-git-tutorial)
       * Git Bash terminal - [Here is a link to Git reference manuals and some good videos](https://git-scm.com/doc)
 * Mac
@@ -21,16 +21,20 @@
   $ git config --global user.name "Your Name"
   $ git config --global user.email johndoe@example.com
   ```
-  * Make a directory to put house your code. I typically create folders under my home/user directory. My typical folder structure is: 
-
+  * Make a directory to house your code. I typically create folders under my home(Mac)/user(Windows) directory. My typical folder structure is: 
   ```  
     home/user directory
        dev
          git
            My Git Projects
   ```  
-
 * Cloning FTC app code
-  * Open a command prompt (terminal in Mac, Git Bash in Windows
-
-  + So from the command prompt
+  * Open a command line (terminal in Mac, Git Bash in Windows)
+  * Change directory to your git directory. Example:
+  ```
+  cd ~/dev/git
+  ```
+  * Open your browser and navigate to [Our FTC app repository](https://github.com/IronCoreRobotics/ftc_app).
+  * Click on the green "clone or download" button. Click the clipboard icon to the left of https://github.com/IronCoreRobotics/ftc_app.git.
+  * Back in your command line type "git clone". Then right click and paste the repository address you copied from GitHub.
+  * It should create an ftc_app directory. Type "ls" to confirm
